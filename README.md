@@ -3,7 +3,7 @@
 TDM (Tizrun Download Manager) is a modern Windows download management application developed to make downloading, organizing, and managing files easier, faster, and more convenient.
 
 - **App Only in Farsi Language. The program will soon be translated into 9 languages.**
-- **َThe App completely free.**
+- **The App completely free.**
   
 Built with C# and .NET 10, TDM brings download management into a dedicated desktop environment where users can manage their download activities, monitor transfer progress, organize downloaded content, and access important download controls from one place.
 
